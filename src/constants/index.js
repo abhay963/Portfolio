@@ -32,6 +32,7 @@ import {
   empcopilot,
   geeksforgeeks,
   sihstaff,
+  movieml
 } from "../assets";
 export const navLinks = [
   {
@@ -95,37 +96,42 @@ const experiences = [
 
 
 
+
 const projects = [
   {
-  name: "Employee Copilot",
-  description:
-    "AI-powered workplace assistant for contextual employee support, intelligent knowledge retrieval, and workflow automation across company tools.",
-  tags: [
-    { name: "react", color: "blue-text-gradient" },
-    { name: "langchain", color: "green-text-gradient" },
-    { name: "langgraph", color: "pink-text-gradient" },
-    { name: "gemini", color: "orange-text-gradient" },
-  ],
-  image: empcopilot,
-  source_code_link: "https://employee-copilot.vercel.app/",
-},
- {
-  name: "GD Arena × StudyMate",
-  description:
-    "AI-powered GD platform  & LangChain-based StudyMate for contextual learning, smart topic assistance, and placement-focused practice.",
-  tags: [
-    { name: "react", color: "blue-text-gradient" },
-    { name: "langchain", color: "green-text-gradient" },
-    { name: "rag", color: "pink-text-gradient" },
-    { name: "ai", color: "orange-text-gradient" },
-  ],
-  image: gdarena,
-  source_code_link: "https://gd-arena-cgh4.vercel.app/",
-},
-{
+    name: "Employee Copilot",
+    description:
+      "AI-powered workplace assistant for contextual employee support, intelligent knowledge retrieval, and workflow automation across company tools.",
+    tags: [
+      { name: "react", color: "blue-text-gradient" },
+      { name: "langchain", color: "green-text-gradient" },
+      { name: "langgraph", color: "pink-text-gradient" },
+      { name: "gemini", color: "orange-text-gradient" },
+    ],
+    image: empcopilot,
+    source_code_link: "https://github.com/abhay963/Employee-Copilot",
+    live_demo_link: "https://employee-copilot.vercel.app/",
+  },
+
+  {
+    name: "GD Arena × StudyMate",
+    description:
+      "AI-powered group discussion platform featuring two AI agents for interactive GD practice, alongside a LangChain-based StudyMate for contextual learning.",
+    tags: [
+      { name: "react", color: "blue-text-gradient" },
+      { name: "langchain", color: "green-text-gradient" },
+      { name: "rag", color: "pink-text-gradient" },
+      { name: "ai", color: "orange-text-gradient" },
+    ],
+    image: gdarena,
+    source_code_link: "https://github.com/abhay963/GDArena",
+    live_demo_link: "https://gd-arena-cgh4.vercel.app/",
+  },
+
+  {
     name: "Nagar-Sahayata Portal",
     description:
-      "• Civic complaint management system\n• Role-based dashboards\n• Issue tracking & resolution\n• Built using MERN stack",
+      "Civic complaint management platform with role-based dashboards, complaint tracking, department-wise routing, and issue resolution.",
     tags: [
       { name: "react", color: "blue-text-gradient" },
       { name: "nodejs", color: "green-text-gradient" },
@@ -133,53 +139,73 @@ const projects = [
       { name: "mongodb", color: "orange-text-gradient" },
     ],
     image: sihstaff,
-    source_code_link: "https://nagar-sahayata-portal.vercel.app/",
+    source_code_link: "https://github.com/abhay963/Nagar-Sahayata-Portal",
+    live_demo_link: "https://nagar-sahayata-portal.vercel.app/",
   },
- {
-  name: "DriveHub Inventory System",
+
+{
+  name: "Movie Recommendation System",
   description:
-    "• Inventory management system for admins & customers\n• Admin can add, update & manage inventory\n• Customers can browse and purchase products\n• Real-time inventory tracking & stock management",
+    "Interactive movie recommendation platform that suggests similar movies based on user selections, featuring dynamic search, movie details, and a responsive user interface.",
   tags: [
     { name: "react", color: "blue-text-gradient" },
-    { name: "nodejs", color: "green-text-gradient" },
-    { name: "express", color: "pink-text-gradient" },
-    { name: "mongodb", color: "orange-text-gradient" },
+    { name: "javascript", color: "green-text-gradient" },
+    { name: "tailwindcss", color: "pink-text-gradient" },
+    { name: "movie-api", color: "orange-text-gradient" },
   ],
-  image: drivehub,
-  source_code_link: "https://drivehub-inventory-system.vercel.app/",
+  image: movieml,
+  source_code_link: "https://github.com/abhay963/Movie-Recommendation-System-",
+  live_demo_link: "https://movie-recommendation-system-iota-five.vercel.app/",
 },
+
+  {
+    name: "DriveHub Inventory System",
+    description:
+      "Full-stack inventory management system with admin controls, product management, customer browsing, and real-time stock tracking.",
+    tags: [
+      { name: "react", color: "blue-text-gradient" },
+      { name: "nodejs", color: "green-text-gradient" },
+      { name: "express", color: "pink-text-gradient" },
+      { name: "mongodb", color: "orange-text-gradient" },
+    ],
+    image: drivehub,
+    source_code_link: "https://github.com/abhay963/drivehub-inventory-system",
+    live_demo_link: "https://drivehub-inventory-system.vercel.app/",
+  },
+
   {
     name: "VetCare AI",
     description:
-      "• AI-powered animal healthcare platform\n• Upload images/videos for disease detection\n• Personalized remedies & nutrition suggestions\n•doctor booking system",
+      "AI-powered animal healthcare platform supporting disease detection through image and video uploads, personalized recommendations, and doctor booking.",
     tags: [
       { name: "nextjs", color: "blue-text-gradient" },
       { name: "clerk", color: "green-text-gradient" },
       { name: "prisma", color: "pink-text-gradient" },
       { name: "ai", color: "orange-text-gradient" },
     ],
-   image: vetcareai,
-    source_code_link: "https://vet-care-ai.vercel.app/",
+    image: vetcareai,
+    source_code_link: "https://github.com/abhay963/VetCare-AI",
+    live_demo_link: "https://vet-care-ai.vercel.app/",
   },
- 
- 
+
   {
     name: "QuickNotes",
     description:
-      "• Notes saving with local storage\n• Search, copy & sharing features\n• Clean responsive UI\n• Built with React & Redux",
+      "Responsive note-taking application with local storage, search, copy, and sharing functionality, built using React and Redux.",
     tags: [
       { name: "react", color: "blue-text-gradient" },
       { name: "tailwind", color: "green-text-gradient" },
-      { name: "css", color: "pink-text-gradient" },
+      { name: "redux", color: "pink-text-gradient" },
     ],
     image: notes,
-    source_code_link: "https://notes-saver-dusky.vercel.app/",
+    source_code_link: "https://github.com/abhay963/Notes-Saver",
+    live_demo_link: "https://notes-saver-dusky.vercel.app/",
   },
 
   {
     name: "Netflix Clone",
     description:
-      "• Full-stack streaming platform clone\n• User authentication system\n• Movie API integration\n• Responsive Netflix-style UI",
+      "Streaming platform clone featuring user authentication, movie API integration, and a responsive Netflix-inspired interface.",
     tags: [
       { name: "react", color: "blue-text-gradient" },
       { name: "tailwindcss", color: "green-text-gradient" },
@@ -187,12 +213,13 @@ const projects = [
     ],
     image: netflix,
     source_code_link: "https://github.com/abhay963/Netflix-Clone",
+    live_demo_link: "https://github.com/abhay963/Netflix-Clone",
   },
 
   {
     name: "LangChat",
     description:
-      "• Real-time language exchange platform\n• Text, audio & video calls\n• WebRTC integration\n• Global user connectivity",
+      "Real-time language exchange platform featuring text messaging, audio and video calls, and WebRTC-powered communication.",
     tags: [
       { name: "react", color: "blue-text-gradient" },
       { name: "nodejs", color: "green-text-gradient" },
@@ -203,12 +230,10 @@ const projects = [
     source_code_link: "https://github.com/abhay963/LangChat",
   },
 
- 
-
   {
     name: "Resume Analyzer",
     description:
-      "• AI-based resume analysis tool\n• ATS keyword matching\n• Real-time scoring system\n• Job description alignment",
+      "AI-based resume analysis tool featuring ATS keyword matching, resume scoring, and job description alignment.",
     tags: [
       { name: "nodejs", color: "blue-text-gradient" },
       { name: "express", color: "green-text-gradient" },
@@ -221,71 +246,77 @@ const projects = [
   {
     name: "Bihar Tourism",
     description:
-      "• Interactive tourism showcase website\n• Maps & photo galleries\n• Smooth animations\n• Responsive design",
+      "Interactive tourism showcase website featuring maps, photo galleries, smooth animations, and responsive design.",
     tags: [
       { name: "html", color: "blue-text-gradient" },
       { name: "css", color: "green-text-gradient" },
       { name: "javascript", color: "pink-text-gradient" },
     ],
     image: bihar,
-    source_code_link: "https://abhay963.github.io/BIHAR-TOURISM/",
+    source_code_link: "https://github.com/abhay963/BIHAR-TOURISM",
+    live_demo_link: "https://abhay963.github.io/BIHAR-TOURISM/",
   },
 
   {
     name: "Fanta",
     description:
-      "• Animated landing page design\n• Bold visuals & transitions\n• Interactive UI elements\n• Front-end focused project",
+      "Animated landing page featuring bold visuals, smooth transitions, and interactive frontend elements.",
     tags: [
       { name: "react", color: "blue-text-gradient" },
       { name: "mongodb", color: "green-text-gradient" },
       { name: "tailwind", color: "pink-text-gradient" },
     ],
     image: fanta,
-    source_code_link: "https://abhay963.github.io/fanta/",
+    source_code_link: "https://github.com/abhay963/fanta",
+    live_demo_link: "https://abhay963.github.io/fanta/",
   },
 
   {
     name: "Random Password Generator",
     description:
-      "• Custom strong password generation\n• Symbol & number options\n• Instant copy feature\n• Simple & secure UI",
+      "Password generator with customizable symbols, numbers, strong password generation, and instant copy functionality.",
     tags: [
       { name: "javascript", color: "blue-text-gradient" },
       { name: "html", color: "green-text-gradient" },
       { name: "css", color: "pink-text-gradient" },
     ],
     image: random,
-    source_code_link: "https://abhay963.github.io/Random-Password-Generator/",
+    source_code_link: "https://github.com/abhay963/Random-Password-Generator",
+    live_demo_link: "https://abhay963.github.io/Random-Password-Generator/",
   },
 
   {
     name: "QR Code Generator",
     description:
-      "• QR generation from text/links\n• Instant download option\n• Offline functionality\n• Privacy-focused design",
+      "Lightweight QR code generator supporting text and URL conversion, instant downloads, and offline functionality.",
     tags: [
       { name: "html", color: "blue-text-gradient" },
       { name: "javascript", color: "green-text-gradient" },
       { name: "css", color: "pink-text-gradient" },
     ],
     image: qr,
-    source_code_link: "https://abhay963.github.io/QR-code-generator/",
+    source_code_link: "https://github.com/abhay963/QR-code-generator",
+    live_demo_link: "https://abhay963.github.io/QR-code-generator/",
   },
 
   {
     name: "Weather App",
     description:
-      "• Live weather data display\n• API-based forecast fetching\n• Wind & humidity tracking\n• Mobile responsive UI",
+      "Weather application displaying live weather conditions, forecasts, wind speed, and humidity using weather APIs.",
     tags: [
       { name: "javascript", color: "blue-text-gradient" },
       { name: "api", color: "green-text-gradient" },
       { name: "css", color: "pink-text-gradient" },
     ],
     image: weather,
-    source_code_link: "https://abhay963.github.io/-Weather-Forecast-Application/",
+    source_code_link: "https://github.com/abhay963/Weather-Forecast-Application",
+    live_demo_link: "https://abhay963.github.io/-Weather-Forecast-Application/",
   },
 ];
 
+export { experiences, projects };
 
 
 
 
-export {   experiences,  projects };
+

@@ -6,12 +6,14 @@ import { SectionWrapper } from "../hoc";
 import { projects } from "../constants";
 import { ExternalLink, Github as GithubIcon, ArrowUpRight } from "lucide-react";
 
+
 const ProjectCard = ({
   name,
   description,
   tags,
   image,
   source_code_link,
+  live_demo_link,
   index,
 }) => {
   return (
@@ -23,7 +25,7 @@ const ProjectCard = ({
       whileHover={{ y: -12 }}
       className="group relative overflow-hidden rounded-3xl border border-white/8 bg-zinc-900/30 backdrop-blur-2xl"
     >
-      {/* Image Container */}
+      {/* Image */}
       <div className="relative w-full h-[280px] overflow-hidden">
         <motion.img
           src={image}
@@ -31,26 +33,30 @@ const ProjectCard = ({
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
         />
 
-        {/* Gradient Overlay */}
         <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/50 to-transparent opacity-80" />
 
         {/* Action Buttons */}
         <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-          <motion.button
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.95 }}
-            onClick={() => window.open(source_code_link, "_blank")}
-            className="flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium text-sm hover:bg-white/20 transition-colors"
-          >
-            <GithubIcon size={18} />
-            <span>View Code</span>
-          </motion.button>
 
+          {/* GitHub Button */}
           {source_code_link && (
             <motion.button
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
-              onClick={() => window.open(source_code_link, "_blank")}
+              onClick={() => window.open(source_code_link, "_blank", "noopener,noreferrer")}
+              className="flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium text-sm hover:bg-white/20 transition-colors"
+            >
+              <GithubIcon size={18} />
+              <span>View Code</span>
+            </motion.button>
+          )}
+
+          {/* Live Demo Button */}
+          {live_demo_link && (
+            <motion.button
+              whileHover={{ scale: 1.1 }}
+              whileTap={{ scale: 0.95 }}
+              onClick={() => window.open(live_demo_link, "_blank", "noopener,noreferrer")}
               className="flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 text-white font-medium text-sm shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 transition-shadow"
             >
               <ExternalLink size={18} />
@@ -85,7 +91,7 @@ const ProjectCard = ({
         </div>
       </div>
 
-      {/* Bottom Glow Line */}
+      {/* Bottom Glow */}
       <div className="absolute bottom-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
     </motion.div>
   );
