@@ -274,61 +274,7 @@ const projects = [
     live_demo_link: "https://abhay963.github.io/BIHAR-TOURISM/",
   },
 
-  {
-    name: "Fanta",
-    description:
-      "Animated landing page featuring bold visuals, smooth transitions, and interactive frontend elements.",
-    tags: [
-      { name: "react", color: "blue-text-gradient" },
-      { name: "mongodb", color: "green-text-gradient" },
-      { name: "tailwind", color: "pink-text-gradient" },
-    ],
-    image: fanta,
-    source_code_link: "https://github.com/abhay963/fanta",
-    live_demo_link: "https://abhay963.github.io/fanta/",
-  },
-
-  {
-    name: "Random Password Generator",
-    description:
-      "Password generator with customizable symbols, numbers, strong password generation, and instant copy functionality.",
-    tags: [
-      { name: "javascript", color: "blue-text-gradient" },
-      { name: "html", color: "green-text-gradient" },
-      { name: "css", color: "pink-text-gradient" },
-    ],
-    image: random,
-    source_code_link: "https://github.com/abhay963/Random-Password-Generator",
-    live_demo_link: "https://abhay963.github.io/Random-Password-Generator/",
-  },
-
-  {
-    name: "QR Code Generator",
-    description:
-      "Lightweight QR code generator supporting text and URL conversion, instant downloads, and offline functionality.",
-    tags: [
-      { name: "html", color: "blue-text-gradient" },
-      { name: "javascript", color: "green-text-gradient" },
-      { name: "css", color: "pink-text-gradient" },
-    ],
-    image: qr,
-    source_code_link: "https://github.com/abhay963/QR-code-generator",
-    live_demo_link: "https://abhay963.github.io/QR-code-generator/",
-  },
-
-  {
-    name: "Weather App",
-    description:
-      "Weather application displaying live weather conditions, forecasts, wind speed, and humidity using weather APIs.",
-    tags: [
-      { name: "javascript", color: "blue-text-gradient" },
-      { name: "api", color: "green-text-gradient" },
-      { name: "css", color: "pink-text-gradient" },
-    ],
-    image: weather,
-    source_code_link: "https://github.com/abhay963/Weather-Forecast-Application",
-    live_demo_link: "https://abhay963.github.io/-Weather-Forecast-Application/",
-  },
+  
 ];
 
 export { experiences, projects };
