@@ -8,6 +8,7 @@ import {
   html,
   css,
   reactjs,
+  docuscan,
   redux,
   tailwind,
   drivehub,
@@ -98,6 +99,22 @@ const experiences = [
 
 
 const projects = [
+{
+  name: "DocuScan",
+  description:
+    "AI-powered document intelligence platform that extracts text from PDFs using OCR and transforms unstructured documents into structured JSON through intelligent AI-based entity recognition.",
+  tags: [
+    { name: "react", color: "blue-text-gradient" },
+    { name: "python", color: "green-text-gradient" },
+    { name: "fastapi", color: "pink-text-gradient" },
+    { name: "tesseract.js", color: "orange-text-gradient" },
+    { name: "groq", color: "blue-text-gradient" },
+    { name: "ocr", color: "green-text-gradient" },
+  ],
+  image: docuscan,
+  source_code_link: "https://github.com/abhay963/DocuScan",
+  live_demo_link: "https://docu-scan-red.vercel.app/",
+},
   {
     name: "Employee Copilot",
     description:
@@ -143,20 +160,7 @@ const projects = [
     live_demo_link: "https://nagar-sahayata-portal.vercel.app/",
   },
 
-{
-  name: "Movie Recommendation System",
-  description:
-    "Interactive movie recommendation platform that suggests similar movies based on user selections, featuring dynamic search, movie details, and a responsive user interface.",
-  tags: [
-    { name: "react", color: "blue-text-gradient" },
-    { name: "javascript", color: "green-text-gradient" },
-    { name: "tailwindcss", color: "pink-text-gradient" },
-    { name: "movie-api", color: "orange-text-gradient" },
-  ],
-  image: movieml,
-  source_code_link: "https://github.com/abhay963/Movie-Recommendation-System-",
-  live_demo_link: "https://movie-recommendation-system-iota-five.vercel.app/",
-},
+
 
   {
     name: "DriveHub Inventory System",
@@ -187,7 +191,20 @@ const projects = [
     source_code_link: "https://github.com/abhay963/VetCare-AI",
     live_demo_link: "https://vet-care-ai.vercel.app/",
   },
-
+{
+  name: "Movie Recommendation System",
+  description:
+    "Interactive movie recommendation platform that suggests similar movies based on user selections, featuring dynamic search, movie details, and a responsive user interface.",
+  tags: [
+    { name: "react", color: "blue-text-gradient" },
+    { name: "javascript", color: "green-text-gradient" },
+    { name: "tailwindcss", color: "pink-text-gradient" },
+    { name: "movie-api", color: "orange-text-gradient" },
+  ],
+  image: movieml,
+  source_code_link: "https://github.com/abhay963/Movie-Recommendation-System-",
+  live_demo_link: "https://movie-recommendation-system-iota-five.vercel.app/",
+},
   {
     name: "QuickNotes",
     description:
